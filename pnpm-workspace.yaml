@@ -4,5 +4,5 @@ packages:
 
 onlyBuiltDependencies:
   - esbuild
-  - "@homebridge/node-pty-prebuilt-multiarch"
+  - node-pty
   - better-sqlite3

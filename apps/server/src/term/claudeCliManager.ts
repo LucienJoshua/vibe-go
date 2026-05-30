@@ -64,7 +64,7 @@ async function resolveClaudeBin(): Promise<string> {
 
 async function loadPty(): Promise<Pty> {
   try {
-    const m = (await import("@homebridge/node-pty-prebuilt-multiarch")) as any;
+    const m = (await import("node-pty")) as any;
     if (m?.spawn) return m as Pty;
   } catch {}
 
@@ -74,9 +74,6 @@ async function loadPty(): Promise<Pty> {
   const fallback = path.join(
     remotecodingDir,
     "my-remote",
-    "node_modules",
-    "@homebridge",
-    "node-pty-prebuilt-multiarch",
     "lib",
     "index.js",
   );

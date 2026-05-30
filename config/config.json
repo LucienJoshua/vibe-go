@@ -2,6 +2,7 @@
   "server": {
     "port": 3990
   },
+  "roots": [],
   "dangerousCommandDenylist": [
     "sudo",
     "su",
